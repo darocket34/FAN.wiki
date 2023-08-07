@@ -14,6 +14,7 @@ store = {
       Organizer: {
         organizerData,
       },
+      Events: [eventsData]
       Venues: [venuesData],
     },
   },
